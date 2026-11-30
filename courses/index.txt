@@ -24,3 +24,4 @@ francais_degres_adjectif_aya.txt
 svt_fonctionnement_appareil_digestif_anfal_2.txt
 mathematiques_addition_soustraction_nombres_relatifs_aya.txt
 francais_groupes_dans_phrase_heba.txt
+physique_chimie_circuits_electriques_anfal.txt
