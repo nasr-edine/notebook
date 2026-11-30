@@ -1,0 +1,14 @@
+Titre: Les Circuits Électriques
+Matière: Physique-Chimie
+Pour: Anfal
+Emoji: ⚡
+
+---
+
+audio | Les circuits électriques – audio | https://youtu.be/WPA9lWyS30A
+video | Les circuits électriques – vidéo explicative | https://youtu.be/lDizl4COA6g
+slides | La Schématisation Électrique – support de cours | https://nasr-edine.github.io/notebook/ressources/La_Sch%C3%A9matisation_%C3%89lectrique.pdf
+infographie | Les Bases du Circuit Électrique – infographie | https://nasr-edine.github.io/notebook/ressources/Les_Bases_du_Circuit_%C3%89lectrique.png
+carte mentale | Les Circuits Électriques – carte mentale | https://notebooklm.link.google/fnQqlzPaQwTA
+flashcard | Circuits Électriques – flashcards | https://notebooklm.link.google/uEnmDM3tsAoN
+quiz | Électricité – quiz | https://notebooklm.link.google/uUjkOw9ii8wd
