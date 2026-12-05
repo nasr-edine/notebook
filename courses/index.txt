@@ -30,3 +30,4 @@ bilan_scolaire_progression_aya.txt
 bilan_scolaire_premier_trimestre_anfal.txt
 anglais_comprehension_ecrite_aya.txt
 physique_chimie_ions_formation_ph_aya.txt
+mathematiques_calcul_litteral_aya.txt
