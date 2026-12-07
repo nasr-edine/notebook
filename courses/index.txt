@@ -32,3 +32,4 @@ anglais_comprehension_ecrite_aya.txt
 physique_chimie_ions_formation_ph_aya.txt
 mathematiques_calcul_litteral_aya.txt
 anglais_preparation_debat_aya.txt
+francais_lexique_passe_simple_anfal.txt
